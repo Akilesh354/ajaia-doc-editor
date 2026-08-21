@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react"
 
-const API = "http://127.0.0.1:8000"
+const API = "https://ajaia-doc-editor-9oop.onrender.com"
 const OWNER_ID = 1
 
 function App() {
