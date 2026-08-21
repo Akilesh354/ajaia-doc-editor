@@ -1,16 +1,41 @@
-# React + Vite
+# Ajaia Docs
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A full-stack document editor built with React, Vite, FastAPI, Python and SQLite.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Document creation
+- Document editing
+- Rename documents
+- Persistent document storage
+- Rich-text formatting
+- TXT/Markdown file import
+- Document sharing
+- Viewer permissions
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Frontend: React + Vite
+- Backend: FastAPI + Python
+- Database: SQLite
+- Testing: Pytest
 
-## Expanding the Oxlint configuration
+## Live Backend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+https://ajaia-doc-editor-9oop.onrender.com
+
+## API Documentation
+
+https://ajaia-doc-editor-9oop.onrender.com/docs
+
+## Repository
+
+https://github.com/Akilesh354/ajaia-doc-editor
+
+## Testing
+
+Run:
+
+```bash
+cd backend
+python -m pytest
